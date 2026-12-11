@@ -2,7 +2,7 @@
 
 Beginner-friendly mechanical engineering notes, worked examples, and practice problems. Start with [Statics](statics/README.md).
 
-**Independent study material, not an official course guide.** These notes do not establish university prerequisites, transfer equivalencies, graduation requirements, exam coverage, or instructor policies. Use the current syllabus and official advising/transfer decisions for those questions. Examples are idealized learning exercises, not design approval for real structures.
+*Independent study notes, not an official course guide. Check your syllabus for course requirements.*
 
 ## Subjects
 
